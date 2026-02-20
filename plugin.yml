@@ -1,0 +1,16 @@
+name: SimpleVaultPro
+version: 2.0
+main: me.simplevault.SimpleVaultPro
+api-version: 1.21
+
+commands:
+  kho:
+    description: Mở kho
+    usage: /kho
+    permission: kho.use
+
+permissions:
+  kho.use:
+    default: true
+  kho.admin:
+    default: op
